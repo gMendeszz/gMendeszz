@@ -29,13 +29,13 @@ In my personal projects, I explore game mechanics, artificial life, evolutionary
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,kotlin,php,html,css" alt="TypeScript, JavaScript, Kotlin, PHP, HTML5, CSS3" />
+  <img src="https://skillicons.dev/icons?i=ts,js,kotlin,php,python,html,css" alt="TypeScript, JavaScript, Kotlin, PHP, Python, HTML5, CSS3" />
 </p>
 
 ### Frontend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,vite,tailwind" alt="React, Next.js, Vue.js, Vite, Tailwind CSS" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind" alt="React, Next.js, Vite, Tailwind CSS" />
 </p>
 
 ### Mobile
@@ -50,7 +50,7 @@ React Native • Expo • Jetpack Compose • Android SDK • MVVM
 ### Backend & APIs
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel" alt="PHP, Laravel" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,python" alt="PHP, Laravel, Python" />
 </p>
 
 REST APIs • Authentication • API Integration • Data Handling
@@ -81,7 +81,7 @@ Plesk • Production Deployment • Server Configuration • Web Security
 
 Currently working at **BeLogic**, contributing to the development, maintenance and delivery of web and mobile applications.
 
-- Building web applications with React, Next.js and Vue.js.
+- Building web applications with React and Next.js.
 - Developing cross-platform mobile applications with React Native and Expo.
 - Creating reusable components and modular application architectures.
 - Integrating REST APIs and implementing authentication flows.
