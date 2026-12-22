@@ -41,7 +41,8 @@ In my personal projects, I explore game mechanics, artificial life, evolutionary
 ### Mobile
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,kotlin,androidstudio" alt="React Native, Kotlin, Android Studio" />
+  <img height="48" src="https://skillicons.dev/icons?i=react,kotlin" alt="React Native, Kotlin" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" alt="Android" />
 </p>
 
 React Native • Expo • Jetpack Compose • Android SDK • MVVM
