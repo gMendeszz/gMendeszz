@@ -1,64 +1,115 @@
 <h1 align="center">Guilherme Mendes</h1>
 
 <p align="center">
-  Android Developer - Kotlin • Jetpack Compose • React Native • TypeScript • Next.js
+  <strong>Software Developer</strong>
+</p>
+
+<p align="center">
+  Mobile Development • Web Development • Software Architecture
 </p>
 
 ---
 
-## About
+## About Me
 
-I build modern, scalable and well-structured mobile and web applications.
+I'm a Software Developer based in Curitiba, Brazil, with professional
+experience building and maintaining web and mobile applications.
 
-My main focus is Android development using Kotlin and Jetpack Compose, where I design applications with strong architecture, maintainability and performance.
+I work across different stages of software development, from designing
+user interfaces and integrating APIs to deploying applications and
+troubleshooting production environments.
 
-I also have a solid background in frontend development with React and Next.js, allowing me to build consistent and high-quality user experiences across platforms.
+My main stack includes TypeScript, React, Next.js and React
+Native, alongside native Android development with Kotlin and Jetpack
+Compose.
 
-I approach software development with a product mindset, prioritizing clean architecture, scalability, and user experience.
+I'm also interested in game development, artificial intelligence,
+developer tools, automation and software architecture.
 
-I have experience building mobile and web applications, integrating REST APIs, implementing authentication flows, managing state and designing reusable component systems.
-
----
-
-## What I Work On
-
-- Development of Android applications using Kotlin and Jetpack Compose
-- Cross-platform mobile development with React Native
-- Development of modern web applications with React and Next.js
-- Component-driven architecture and modular structures
-- API integration and data handling
-- Authentication flows and business rules
-- Clean code and scalable architecture (MVVM)
-- Performance and user experience optimization
-- Application publishing (Google Play & App Store)
-
----
+In my personal projects, I explore game mechanics, artificial life,
+evolutionary simulations and autonomous agents, as well as new ways
+to improve software development workflows through AI.
 
 ## Tech Stack
 
-<p align="left">
-  <img height="32" title="Kotlin" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" />
-  <img height="32" title="Android" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" />
-  <img height="32" title="Javascript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-  <img height="32" title="Typescript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-  <img height="32" title="React | React Native" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-  <img height="32" title="Next.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" />
-  <img height="32" title="Tailwind" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />
-  <img height="32" title="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,kotlin,php,html,css" />
 </p>
 
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind" />
+</p>
+
+### Mobile
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,kotlin,androidstudio" />
+</p>
+
+React Native • Expo • Jetpack Compose • Android SDK • MVVM
+
+### Backend & APIs
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel" />
+</p>
+
+REST APIs • Authentication • API Integration • Data Handling
+
+### Tools & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,ubuntu,vscode" />
+</p>
+
+Plesk • Production Deployment • Server Configuration • Web Security
+
+## Professional Experience
+
+Currently working at **BeLogic**, contributing to the development,
+maintenance and delivery of web and mobile applications.
+
+- Building web applications with React, Next.js and Vue.js.
+- Developing cross-platform mobile applications with React Native and Expo.
+- Creating reusable components and modular application architectures.
+- Integrating REST APIs and implementing authentication flows.
+- Managing application state and business logic.
+- Publishing mobile applications to Google Play and the App Store.
+- Deploying and maintaining applications in production environments.
+- Troubleshooting production issues and improving application security.
+- Optimizing performance and user experience across platforms.
+
+## Personal Projects
+
+### Nexus
+
+A local development tool designed to orchestrate AI coding agents,
+manage tasks and monitor resource usage across development workflows.
+
+The project explores multi-agent coordination, token efficiency,
+task execution and Model Context Protocol (MCP) integration.
+
+### Atlas Mesozoico
+
+An interactive web project exploring prehistoric life and the
+Mesozoic Era, combining technology with my interest in paleontology.
+
+[Live Demo](https://gmendeszz.github.io/atlas-mesozoico/)
+
+## Currently Exploring
+
+- AI agents and multi-agent orchestration
+- Developer productivity tools
+- Software architecture and distributed systems
+- Artificial life and evolutionary simulations
+- Game development
+
 ---
 
-## Experience
-
-I am currently working as a Mobile Developer, contributing to the development of web and mobile applications using React Native.
-
-I also develop Android applications using Kotlin and Jetpack Compose, applying MVVM architecture, clean code principles and scalable structures.
-
-My work includes API integration, authentication flows, reusable components, testing and deployment to production environments.
-
----
-
-## Direction
-
-Growing as an Android-focused developer, building scalable and high-quality mobile applications while leveraging my frontend background to create consistent cross-platform experiences.
+<p align="center">
+  Curitiba, Paraná, Brazil
+</p>
